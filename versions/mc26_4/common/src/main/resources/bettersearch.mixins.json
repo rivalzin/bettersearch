@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8.4",
+  "package": "com.rivalzin.bettersearch.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CreativeModeInventoryScreenMixin",
+    "CreativeScreenAccessor",
+    "RecipeBookComponentMixin",
+    "CommandSuggestionsMixin",
+    "MinecraftFriendsKeyMixin",
+    "ChatScreenMixin",
+    "KeyMappingMixin",
+    "KeyMappingClickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

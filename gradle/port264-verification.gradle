@@ -1,0 +1,26 @@
+sourceSets {
+    portVerification {
+        java.srcDir rootProject.file('tools/port264')
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+}
+
+dependencies {
+    portVerificationImplementation 'org.ow2.asm:asm-tree:9.10.1'
+}
+
+tasks.register('port264Test', JavaExec) {
+    group = 'verification'
+    dependsOn tasks.named('portVerificationClasses')
+    classpath = sourceSets.portVerification.runtimeClasspath
+    mainClass = 'com.rivalzin.bettersearch.tools.BetterSearchPort264Test'
+    args project.name
+    jvmArgs '-Dfile.encoding=UTF-8'
+}
+
+tasks.named('check') {
+    if (rootProject.file('tools/port264/BetterSearchPort264Test.java').isFile()) {
+        dependsOn tasks.named('port264Test')
+    }
+}

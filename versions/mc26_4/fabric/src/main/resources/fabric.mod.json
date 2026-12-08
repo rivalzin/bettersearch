@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bettersearch",
+  "version": "${version}",
+  "name": "Better Search",
+  "description": "Makes search bars smarter and better!",
+  "authors": [
+    "rivalzin"
+  ],
+  "contact": {
+    "homepage": "https://www.youtube.com/@Rivalzln",
+    "issues": "https://github.com/rivalzin/BetterSearch/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/bettersearch/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.rivalzin.bettersearch.fabric.BetterSearchFabric"
+    ],
+    "modmenu": [
+      "com.rivalzin.bettersearch.fabric.BetterSearchModMenu"
+    ]
+  },
+  "mixins": [
+    "bettersearch.mixins.json",
+    "bettersearch-jei.mixins.json",
+    "bettersearch-emi.mixins.json",
+    "bettersearch-rei.mixins.json",
+    "bettersearch-toms.mixins.json",
+    "bettersearch-chestsearchbar.mixins.json",
+    "bettersearch-sophisticated.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.4 <26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

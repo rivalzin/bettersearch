@@ -57,6 +57,7 @@ def modules = [
         'versions:mc26_1:neoforge', 'versions:mc26_1:fabric',
         'versions:mc26_2:neoforge', 'versions:mc26_2:fabric',
         'versions:mc26_3:neoforge', 'versions:mc26_3:fabric',
+        'versions:mc26_4:neoforge', 'versions:mc26_4:fabric',
 
         'versions:mc1_20_1:fabric', 'versions:mc1_20_1:forge',
 
